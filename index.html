@@ -316,7 +316,7 @@
             <div>
               <h3>Speaker-attributed recognition</h3>
               <p>The final evaluation set is in Chinese. Task 2 (ESR-ON) is ranked by concatenated minimum-permutation character error rate (cpCER). Speaker-wise hypotheses are concatenated in time and scored at the character level under the minimum-error mapping between reference and hypothesized speakers.</p>
-              <p>Segment start and end times do not contribute to the score. Scoring uses the transcriptions and their speaker assignments. cpCER is calculated separately for each meeting, then averaged with equal weight for every meeting.</p>
+              <p>Segment start and end times do not contribute to the score. Scoring uses the transcriptions and their speaker assignments. Speaker matching is performed independently for each meeting. The final cpCER is the total number of character substitutions, deletions, and insertions across all meetings divided by the total number of reference characters across those meetings.</p>
               <p>An evaluation leaderboard will open later. Submission procedures and formats will be announced when it opens. The official final-evaluation scoring script will not be released before the challenge ends.</p>
             </div>
           </article>
