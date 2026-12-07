@@ -290,191 +290,96 @@ Pretrained models
 <a href="https://huggingface.co/Qwen/Qwen3-ASR-1.7B" target="_blank" rel="noreferrer">https://huggingface.co/Qwen/Qwen3-ASR-1.7B</a></div>
 </details>
 <details class="faq-item"><summary>AS(m)R</summary>
-<div style="white-space:pre-wrap;overflow-wrap:anywhere;margin:1rem 0">**Part 1. Resources used in our current systems**
+<div style="white-space:pre-wrap;overflow-wrap:anywhere;margin:1rem 0">**External resources declared by AS(m)R**
 
-**Models used in our current systems**
+Publicly available pretrained models, datasets and other resources that we use or may use in our EAR-1 systems, in no particular order.
+Revisions are full commit hashes (Hugging Face, ModelScope, GitHub); where a file has no commit or is an archive inside a repository, its
+SHA-256 is given.
+
+**Pretrained models**
 
 | Model | Download | Declared revision or version |
-
 |---|---|---|
-
-| alibabasglab/MossFormer2_SS_16K | <a href="https://huggingface.co/alibabasglab/MossFormer2_SS_16K" target="_blank" rel="noreferrer">https://huggingface.co/alibabasglab/MossFormer2_SS_16K</a> | `407cb030cd66340918ebb6c8cc63b18f8592cdbe` |
-
-| BUT-FIT/diarizen-wavlm-large-s80-md | <a href="https://huggingface.co/BUT-FIT/diarizen-wavlm-large-s80-md" target="_blank" rel="noreferrer">https://huggingface.co/BUT-FIT/diarizen-wavlm-large-s80-md</a> | `6285693ddd5b38e8229acb93f864f3d04a82bee1` |
-
-| BUT-FIT/diarizen-wavlm-large-s80-md-v2 | <a href="https://huggingface.co/BUT-FIT/diarizen-wavlm-large-s80-md-v2" target="_blank" rel="noreferrer">https://huggingface.co/BUT-FIT/diarizen-wavlm-large-s80-md-v2</a> | `027b3e221b9d81dce2be794084f1dbd3ba2da403` |
-
-| Clovermax/AED-TSVAD (code and weights) | <a href="https://github.com/Clovermax/AED-TSVAD" target="_blank" rel="noreferrer">https://github.com/Clovermax/AED-TSVAD</a> weights: <a href="https://drive.google.com/drive/folders/1xVZNnkix5mDpIqsfZEFbmqpmoKQgelxV" target="_blank" rel="noreferrer">https://drive.google.com/drive/folders/1xVZNnkix5mDpIqsfZEFbmqpmoKQgelxV</a> | code commit `03b09bc3729701e3fa9d2c166f4d463a6380c113`; weights `model_wavlm-base+_rvector_cs-ft.zip`
- from the author&#x27;s Google Drive folder linked in the README, SHA-256 `147da7a3df4f2357496c38aee76c2da52ff2195cd0217664ab855f9efbad1e2d` |
-
+| Qwen/Qwen2.5-Omni-7B | <a href="https://huggingface.co/Qwen/Qwen2.5-Omni-7B" target="_blank" rel="noreferrer">https://huggingface.co/Qwen/Qwen2.5-Omni-7B</a> | `ae9e1690543ffd5c0221dc27f79834d0294cba00` |
+| Qwen/Qwen3-ForcedAligner-0.6B | <a href="https://huggingface.co/Qwen/Qwen3-ForcedAligner-0.6B" target="_blank" rel="noreferrer">https://huggingface.co/Qwen/Qwen3-ForcedAligner-0.6B</a> | `c7cbfc2048c462b0d63a45797104fc9db3ad62b7` |
+| FunAudioLLM/Fun-ASR-Nano-2512 (ModelScope) | <a href="https://modelscope.cn/models/FunAudioLLM/Fun-ASR-Nano-2512" target="_blank" rel="noreferrer">https://modelscope.cn/models/FunAudioLLM/Fun-ASR-Nano-2512</a> | tag master, commit `05201c46f1c38592b1567f857c0d56eab3d0d8ef` |
+| openai/whisper-large-v3 | <a href="https://huggingface.co/openai/whisper-large-v3" target="_blank" rel="noreferrer">https://huggingface.co/openai/whisper-large-v3</a> | `06f233fe06e710322aca913c1bc4249a0d71fce1` |
 | Ease3/Xiaomi-CocktailASR-1 | <a href="https://huggingface.co/Ease3/Xiaomi-CocktailASR-1" target="_blank" rel="noreferrer">https://huggingface.co/Ease3/Xiaomi-CocktailASR-1</a> | `b99aafe1d6c83ee1d95a596acdb2f256bc17e1ca` |
-
-| FireRedTeam/FireRedASR2-AED | <a href="https://huggingface.co/FireRedTeam/FireRedASR2-AED" target="_blank" rel="noreferrer">https://huggingface.co/FireRedTeam/FireRedASR2-AED</a> | `2304afed56eacfee6256dee5937ed22ffa0b64ec` |
-
+| mispeech/midashenglm-7b-1021-bf16 | <a href="https://huggingface.co/mispeech/midashenglm-7b-1021-bf16" target="_blank" rel="noreferrer">https://huggingface.co/mispeech/midashenglm-7b-1021-bf16</a> | `f7b0fdb745fc7997a62443007191b50f1c94702b` |
+| Qwen/Qwen2.5-7B-Instruct | <a href="https://huggingface.co/Qwen/Qwen2.5-7B-Instruct" target="_blank" rel="noreferrer">https://huggingface.co/Qwen/Qwen2.5-7B-Instruct</a> | `a09a35458c702b33eeacc393d103063234e8bc28` |
+| BUT-FIT/diarizen-wavlm-large-s80-md-v2 | <a href="https://huggingface.co/BUT-FIT/diarizen-wavlm-large-s80-md-v2" target="_blank" rel="noreferrer">https://huggingface.co/BUT-FIT/diarizen-wavlm-large-s80-md-v2</a> | `027b3e221b9d81dce2be794084f1dbd3ba2da403` |
+| microsoft/NOTSOFAR — css-models/notsofar/conformer1.0/sc (CSS model) | <a href="https://huggingface.co/datasets/microsoft/NOTSOFAR" target="_blank" rel="noreferrer">https://huggingface.co/datasets/microsoft/NOTSOFAR</a> | `ba8fd0f034ce185fe4d24f47e53b4b8194795f07` |
+| nvidia/stt_zh_conformer_transducer_large | <a href="https://huggingface.co/nvidia/stt_zh_conformer_transducer_large" target="_blank" rel="noreferrer">https://huggingface.co/nvidia/stt_zh_conformer_transducer_large</a> | `8a923dba4d4cc33941d0bfa930e56bfa253d40ba` |
 | FireRedTeam/FireRedASR2-LLM | <a href="https://huggingface.co/FireRedTeam/FireRedASR2-LLM" target="_blank" rel="noreferrer">https://huggingface.co/FireRedTeam/FireRedASR2-LLM</a> | `2c5e0f415b9afb8f67cb8b00ea4c54959f70e824` |
-
-| iic/speech_campplus_sv_zh-cn_16k-common | <a href="https://modelscope.cn/models/iic/speech_campplus_sv_zh-cn_16k-common" target="_blank" rel="noreferrer">https://modelscope.cn/models/iic/speech_campplus_sv_zh-cn_16k-common</a> | tag v1.0.0, commit `7e452fc19c2b0c761d591a4241c332e02dfe10d3` |
-
-| iic/speech_eres2net_large_sv_zh-cn_cnceleb_16k | <a href="https://modelscope.cn/models/iic/speech_eres2net_large_sv_zh-cn_cnceleb_16k" target="_blank" rel="noreferrer">https://modelscope.cn/models/iic/speech_eres2net_large_sv_zh-cn_cnceleb_16k</a> | tag master, commit `75b53a731cadc91c56a6af26ef810eea0ea23208` |
-
-| iic/speech_eres2net_sv_zh-cn_16k-common | <a href="https://modelscope.cn/models/iic/speech_eres2net_sv_zh-cn_16k-common" target="_blank" rel="noreferrer">https://modelscope.cn/models/iic/speech_eres2net_sv_zh-cn_16k-common</a> | tag v1.0.5, commit `8cf6631070cd5771e866575dc0eee6777a610042` |
-
+| DataoceanAI/dolphin-small | <a href="https://huggingface.co/DataoceanAI/dolphin-small" target="_blank" rel="noreferrer">https://huggingface.co/DataoceanAI/dolphin-small</a> | `1df1f4f848fa1ad4bfe1fbdd1603ae45b5afb2ae` |
+| iic/speech_campplus_sv_zh-cn_3dspeaker_16k | <a href="https://modelscope.cn/models/iic/speech_campplus_sv_zh-cn_3dspeaker_16k" target="_blank" rel="noreferrer">https://modelscope.cn/models/iic/speech_campplus_sv_zh-cn_3dspeaker_16k</a> | tag v1.0.0, commit `575ea9302c1b0d1377e61accbbcb07a17d10d22a` |
+| funasr/fsmn-vad | <a href="https://huggingface.co/funasr/fsmn-vad" target="_blank" rel="noreferrer">https://huggingface.co/funasr/fsmn-vad</a> | `df20e6b30c653645fa4ff125cacfcabd1020a669` |
 | iic/speech_eres2netv2_sv_zh-cn_16k-common | <a href="https://modelscope.cn/models/iic/speech_eres2netv2_sv_zh-cn_16k-common" target="_blank" rel="noreferrer">https://modelscope.cn/models/iic/speech_eres2netv2_sv_zh-cn_16k-common</a> | tag v1.0.1, commit `c0df10ae7e0dec76f922b2cd2dcef25f92225f09` |
-
+| BUT-FIT/diarizen-meeting-base | <a href="https://huggingface.co/BUT-FIT/diarizen-meeting-base" target="_blank" rel="noreferrer">https://huggingface.co/BUT-FIT/diarizen-meeting-base</a> | `5703e6d927305c1d661d03d62cce32e7af777cb2` |
 | nvidia/diar_streaming_sortformer_4spk-v2 | <a href="https://huggingface.co/nvidia/diar_streaming_sortformer_4spk-v2" target="_blank" rel="noreferrer">https://huggingface.co/nvidia/diar_streaming_sortformer_4spk-v2</a> | `84edd514b8ef68004c10086918cd62f2148cbd59` |
-
-| nvidia/Nemotron-3-Diarization | <a href="https://huggingface.co/nvidia/Nemotron-3-Diarization" target="_blank" rel="noreferrer">https://huggingface.co/nvidia/Nemotron-3-Diarization</a> | `52a432672732425e4c19765b9fec9b5810e6f4ba` |
-
-| nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B | <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B" target="_blank" rel="noreferrer">https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B</a> | `c17667641642c4265ff2b7037dd101b7d4567634` |
-
-| OpenMOSS-Team/MOSS-Transcribe-Diarize | <a href="https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize" target="_blank" rel="noreferrer">https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize</a> | `10304d926740cf5a5cee05a268086e3265197910` |
-
-| pyannote/speaker-diarization-community-1 | <a href="https://huggingface.co/pyannote/speaker-diarization-community-1" target="_blank" rel="noreferrer">https://huggingface.co/pyannote/speaker-diarization-community-1</a> | `3533c8cf8e369892e6b79ff1bf80f7b0286a54ee` |
-
-| pyannote/wespeaker-voxceleb-resnet34-LM | <a href="https://huggingface.co/pyannote/wespeaker-voxceleb-resnet34-LM" target="_blank" rel="noreferrer">https://huggingface.co/pyannote/wespeaker-voxceleb-resnet34-LM</a> | `837717ddb9ff5507820346191109dc79c958d614` |
-
+| iic/speech_campplus_sv_zh-cn_16k-common | <a href="https://modelscope.cn/models/iic/speech_campplus_sv_zh-cn_16k-common" target="_blank" rel="noreferrer">https://modelscope.cn/models/iic/speech_campplus_sv_zh-cn_16k-common</a> | tag v1.0.0, commit `7e452fc19c2b0c761d591a4241c332e02dfe10d3` |
+| nvidia/diar_streaming_sortformer_4spk-v2.1 | <a href="https://huggingface.co/nvidia/diar_streaming_sortformer_4spk-v2.1" target="_blank" rel="noreferrer">https://huggingface.co/nvidia/diar_streaming_sortformer_4spk-v2.1</a> | `cd03eee90fbec18297ac31b8c21546e596b7f71c` |
+| AudenAI/TagSpeech-Alimeeting | <a href="https://huggingface.co/AudenAI/TagSpeech-Alimeeting" target="_blank" rel="noreferrer">https://huggingface.co/AudenAI/TagSpeech-Alimeeting</a> | `aec75b40a0d74a6258fc103524b28dc785bd096c` |
+| snakers4/silero-vad (Silero VAD v6.3) | <a href="https://github.com/snakers4/silero-vad/releases/tag/v6.3" target="_blank" rel="noreferrer">https://github.com/snakers4/silero-vad/releases/tag/v6.3</a> | tag v6.3, commit `63d4a2a7bfce8cd9bb39ed8fa0afcb5236d73e01` |
+| iic/speech_eres2net_base_200k_sv_zh-cn_16k-common | <a href="https://modelscope.cn/models/iic/speech_eres2net_base_200k_sv_zh-cn_16k-common" target="_blank" rel="noreferrer">https://modelscope.cn/models/iic/speech_eres2net_base_200k_sv_zh-cn_16k-common</a> | tag v1.0.0, commit `002f3ac02e1664156c92330588900eb08e21370a` |
+| wenet/wespeaker_pretrained_models — voxblink2_samresnet100.zip | <a href="https://modelscope.cn/datasets/wenet/wespeaker_pretrained_models" target="_blank" rel="noreferrer">https://modelscope.cn/datasets/wenet/wespeaker_pretrained_models</a> | dataset commit `548e87a3fa9fb727a7d08d1387e1f710093c56dd`; archive sha256 `8acb906f51366e07d6fdba0498f7464b58d466ccf5ffc60aa272e38bb856462c` |
+| TaurenMountain/PS4 | <a href="https://huggingface.co/TaurenMountain/PS4" target="_blank" rel="noreferrer">https://huggingface.co/TaurenMountain/PS4</a> | `8feb7a1b3da1264659f155c42bfb40a5be88d730` |
+| Clovermax/AED-TSVAD (code and weights) | <a href="https://github.com/Clovermax/AED-TSVAD" target="_blank" rel="noreferrer">https://github.com/Clovermax/AED-TSVAD</a>; weights: <a href="https://drive.google.com/drive/folders/1xVZNnkix5mDpIqsfZEFbmqpmoKQgelxV" target="_blank" rel="noreferrer">https://drive.google.com/drive/folders/1xVZNnkix5mDpIqsfZEFbmqpmoKQgelxV</a> | code commit `03b09bc3729701e3fa9d2c166f4d463a6380c113`; weights `model_wavlm-base+_rvector_cs-ft.zip` from the author's Google Drive folder linked in the README, SHA-256 `147da7a3df4f2357496c38aee76c2da52ff2195cd0217664ab855f9efbad1e2d` |
+| FireRedTeam/FireRedVAD | <a href="https://huggingface.co/FireRedTeam/FireRedVAD" target="_blank" rel="noreferrer">https://huggingface.co/FireRedTeam/FireRedVAD</a> | `7990aaccc6b7aec1e527743bd30201f2c4a03b8c` |
+| Wespeaker/wespeaker-voxceleb-resnet34-LM | <a href="https://huggingface.co/Wespeaker/wespeaker-voxceleb-resnet34-LM" target="_blank" rel="noreferrer">https://huggingface.co/Wespeaker/wespeaker-voxceleb-resnet34-LM</a> | `f0c48c298fd835726c27956a5d617bad7115627e` |
+| stepfun-ai/Step-Audio-2-mini | <a href="https://huggingface.co/stepfun-ai/Step-Audio-2-mini" target="_blank" rel="noreferrer">https://huggingface.co/stepfun-ai/Step-Audio-2-mini</a> | `e36fdd5d71e0ea22f09dd94bbab9bfc544ca1e36` |
+| Qwen/Qwen3-Omni-30B-A3B-Instruct | <a href="https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct" target="_blank" rel="noreferrer">https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct</a> | `26291f793822fb6be9555850f06dfe95f2d7e695` |
+| FunAudioLLM/SenseVoiceSmall | <a href="https://huggingface.co/FunAudioLLM/SenseVoiceSmall" target="_blank" rel="noreferrer">https://huggingface.co/FunAudioLLM/SenseVoiceSmall</a> | `3847d57b6bdf2dd8875cb1508d2af43d80a16bf7` |
+| Qwen/Qwen3-ASR-0.6B | <a href="https://huggingface.co/Qwen/Qwen3-ASR-0.6B" target="_blank" rel="noreferrer">https://huggingface.co/Qwen/Qwen3-ASR-0.6B</a> | `5eb144179a02acc5e5ba31e748d22b0cf3e303b0` |
+| zai-org/glm-4-voice-tokenizer | <a href="https://huggingface.co/zai-org/glm-4-voice-tokenizer" target="_blank" rel="noreferrer">https://huggingface.co/zai-org/glm-4-voice-tokenizer</a> | `a5f2404e63c84e92f5238908e1706316324ebafa` |
 | Qwen/Qwen3-ASR-1.7B | <a href="https://huggingface.co/Qwen/Qwen3-ASR-1.7B" target="_blank" rel="noreferrer">https://huggingface.co/Qwen/Qwen3-ASR-1.7B</a> | `7278e1e70fe206f11671096ffdd38061171dd6e5` |
-
+| merlresearch/tf-locoformer (TF-Locoformer, WHAMR! and Libri2Mix weights) | <a href="https://github.com/merlresearch/tf-locoformer" target="_blank" rel="noreferrer">https://github.com/merlresearch/tf-locoformer</a> | commit `7a615460d347ff7334a13dbb831d16280da72cdc` |
+| microsoft/VibeVoice-ASR | <a href="https://huggingface.co/microsoft/VibeVoice-ASR" target="_blank" rel="noreferrer">https://huggingface.co/microsoft/VibeVoice-ASR</a> | `d0c9efdb8d614685062c04425d91e01b6f37d944` |
+| pyannote/wespeaker-voxceleb-resnet34-LM | <a href="https://huggingface.co/pyannote/wespeaker-voxceleb-resnet34-LM" target="_blank" rel="noreferrer">https://huggingface.co/pyannote/wespeaker-voxceleb-resnet34-LM</a> | `837717ddb9ff5507820346191109dc79c958d614` |
+| FunAudioLLM/Fun-ASR-Nano-2512 | <a href="https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512" target="_blank" rel="noreferrer">https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512</a> | `272c57b82523ada6fd87095e955f8e29100979ab` |
+| funasr/paraformer-zh | <a href="https://huggingface.co/funasr/paraformer-zh" target="_blank" rel="noreferrer">https://huggingface.co/funasr/paraformer-zh</a> | `d7811ee3ac581fbcfdeb37c98c6ba674028433dc` |
+| rewayai/suplime-large | <a href="https://huggingface.co/rewayai/suplime-large" target="_blank" rel="noreferrer">https://huggingface.co/rewayai/suplime-large</a> | `196763213776f1df8804e9d9652dc9f2d9b24540` |
+| BUT-FIT/DiCoW_v3_3 | <a href="https://huggingface.co/BUT-FIT/DiCoW_v3_3" target="_blank" rel="noreferrer">https://huggingface.co/BUT-FIT/DiCoW_v3_3</a> | `c34b64d9a9c5148c65fd355bb188d60343a6b44f` |
+| pyannote/speaker-diarization-community-1 | <a href="https://huggingface.co/pyannote/speaker-diarization-community-1" target="_blank" rel="noreferrer">https://huggingface.co/pyannote/speaker-diarization-community-1</a> | `3533c8cf8e369892e6b79ff1bf80f7b0286a54ee` |
+| moonshotai/Kimi-Audio-7B-Instruct | <a href="https://huggingface.co/moonshotai/Kimi-Audio-7B-Instruct" target="_blank" rel="noreferrer">https://huggingface.co/moonshotai/Kimi-Audio-7B-Instruct</a> | `9a82a84c37ad9eb1307fb6ed8d7b397862ef9e6b` |
+| ZBang/USEF-TSE | <a href="https://huggingface.co/ZBang/USEF-TSE" target="_blank" rel="noreferrer">https://huggingface.co/ZBang/USEF-TSE</a> | `6e2bd14dd3a2d4fcb6abd246cce5f91538c08dbf` |
+| iic/speech_eres2net_large_sv_zh-cn_cnceleb_16k | <a href="https://modelscope.cn/models/iic/speech_eres2net_large_sv_zh-cn_cnceleb_16k" target="_blank" rel="noreferrer">https://modelscope.cn/models/iic/speech_eres2net_large_sv_zh-cn_cnceleb_16k</a> | tag master, commit `75b53a731cadc91c56a6af26ef810eea0ea23208` |
+| FireRedTeam/FireRedAudio | <a href="https://huggingface.co/FireRedTeam/FireRedAudio" target="_blank" rel="noreferrer">https://huggingface.co/FireRedTeam/FireRedAudio</a> | `3abf43d7539a2fc05991b9f89295c892f0a034f0` |
+| chime-dasr/nemo_baseline_models — MSDD_v2_PALO_100ms_intrpl_3scales.nemo | <a href="https://huggingface.co/chime-dasr/nemo_baseline_models" target="_blank" rel="noreferrer">https://huggingface.co/chime-dasr/nemo_baseline_models</a> | `a6a73567c8994b6f849508ab4b67f9ed6db11da5` |
+| nvidia/Nemotron-3-Diarization | <a href="https://huggingface.co/nvidia/Nemotron-3-Diarization" target="_blank" rel="noreferrer">https://huggingface.co/nvidia/Nemotron-3-Diarization</a> | `52a432672732425e4c19765b9fec9b5810e6f4ba` |
+| Wespeaker/wespeaker-voxceleb-redimnet2-B6-LM | <a href="https://huggingface.co/Wespeaker/wespeaker-voxceleb-redimnet2-B6-LM" target="_blank" rel="noreferrer">https://huggingface.co/Wespeaker/wespeaker-voxceleb-redimnet2-B6-LM</a> | `e34354de2429a45894905bd58c24c22250485b9a` |
+| alibabasglab/MossFormer2_SS_16K | <a href="https://huggingface.co/alibabasglab/MossFormer2_SS_16K" target="_blank" rel="noreferrer">https://huggingface.co/alibabasglab/MossFormer2_SS_16K</a> | `407cb030cd66340918ebb6c8cc63b18f8592cdbe` |
+| OpenMOSS-Team/MOSS-Transcribe-Diarize | <a href="https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize" target="_blank" rel="noreferrer">https://huggingface.co/OpenMOSS-Team/MOSS-Transcribe-Diarize</a> | `10304d926740cf5a5cee05a268086e3265197910` |
+| inclusionAI/Ming-3.0-asr-tiny | <a href="https://huggingface.co/inclusionAI/Ming-3.0-asr-tiny" target="_blank" rel="noreferrer">https://huggingface.co/inclusionAI/Ming-3.0-asr-tiny</a> | `ac95e7b1678c08ea6f4a2581a051e432ed63e9b7` |
+| Qwen/Qwen2.5-7B (tokenizer and configuration files only) | <a href="https://huggingface.co/Qwen/Qwen2.5-7B" target="_blank" rel="noreferrer">https://huggingface.co/Qwen/Qwen2.5-7B</a> | `d149729398750b98c0af14eb82c78cfe92750796` |
+| iic/speech_campplus_sv_cn_cnceleb_16k | <a href="https://modelscope.cn/models/iic/speech_campplus_sv_cn_cnceleb_16k" target="_blank" rel="noreferrer">https://modelscope.cn/models/iic/speech_campplus_sv_cn_cnceleb_16k</a> | tag master, commit `9c497b43ed82e345deae3cc54ce6153a9e6e9f61` |
+| iic/speech_eres2net_sv_zh-cn_16k-common | <a href="https://modelscope.cn/models/iic/speech_eres2net_sv_zh-cn_16k-common" target="_blank" rel="noreferrer">https://modelscope.cn/models/iic/speech_eres2net_sv_zh-cn_16k-common</a> | tag v1.0.5, commit `8cf6631070cd5771e866575dc0eee6777a610042` |
+| inclusionAI/Ming-3.0-audio-flash | <a href="https://huggingface.co/inclusionAI/Ming-3.0-audio-flash" target="_blank" rel="noreferrer">https://huggingface.co/inclusionAI/Ming-3.0-audio-flash</a> | `f32a52c70fa94767aec1892f6072326e42177315` |
+| Wespeaker/wespeaker-voxceleb-resnet221-LM | <a href="https://huggingface.co/Wespeaker/wespeaker-voxceleb-resnet221-LM" target="_blank" rel="noreferrer">https://huggingface.co/Wespeaker/wespeaker-voxceleb-resnet221-LM</a> | `26732f43821f238bfb258c5ef54924a798e62118` |
+| pyannote/brouhaha | <a href="https://huggingface.co/pyannote/brouhaha" target="_blank" rel="noreferrer">https://huggingface.co/pyannote/brouhaha</a> | `c93c9b537732dd50c28c0366c73f560c3a7aeb02` |
+| iic/speech_eres2net_base_sv_zh-cn_3dspeaker_16k | <a href="https://modelscope.cn/models/iic/speech_eres2net_base_sv_zh-cn_3dspeaker_16k" target="_blank" rel="noreferrer">https://modelscope.cn/models/iic/speech_eres2net_base_sv_zh-cn_3dspeaker_16k</a> | tag v1.0.1, commit `ee1963756e0b5332494aae640b11f20114e32954` |
+| iic/speech_eres2net_large_sv_zh-cn_3dspeaker_16k | <a href="https://modelscope.cn/models/iic/speech_eres2net_large_sv_zh-cn_3dspeaker_16k" target="_blank" rel="noreferrer">https://modelscope.cn/models/iic/speech_eres2net_large_sv_zh-cn_3dspeaker_16k</a> | tag v1.0.0, commit `7a2d9215f50685d3169bb3550b3e73758b73d519` |
+| stepfun-ai/Step-Audio-R1.1 | <a href="https://huggingface.co/stepfun-ai/Step-Audio-R1.1" target="_blank" rel="noreferrer">https://huggingface.co/stepfun-ai/Step-Audio-R1.1</a> | `8abb296c09123345b09de57dbc2830b6a12134b1` |
+| BUT-FIT/diarizen-wavlm-large-s80-md | <a href="https://huggingface.co/BUT-FIT/diarizen-wavlm-large-s80-md" target="_blank" rel="noreferrer">https://huggingface.co/BUT-FIT/diarizen-wavlm-large-s80-md</a> | `6285693ddd5b38e8229acb93f864f3d04a82bee1` |
+| FireRedTeam/FireRedASR2-AED | <a href="https://huggingface.co/FireRedTeam/FireRedASR2-AED" target="_blank" rel="noreferrer">https://huggingface.co/FireRedTeam/FireRedASR2-AED</a> | `2304afed56eacfee6256dee5937ed22ffa0b64ec` |
+| zhifeixie/Mega-ASR | <a href="https://huggingface.co/zhifeixie/Mega-ASR" target="_blank" rel="noreferrer">https://huggingface.co/zhifeixie/Mega-ASR</a> | `8a10bfd0cccb0c8b3be2852cae1e3ee73d6ffbf1` |
+| iic/speech_eres2netv2w24s4ep4_sv_zh-cn_16k-common | <a href="https://modelscope.cn/models/iic/speech_eres2netv2w24s4ep4_sv_zh-cn_16k-common" target="_blank" rel="noreferrer">https://modelscope.cn/models/iic/speech_eres2netv2w24s4ep4_sv_zh-cn_16k-common</a> | tag v1.0.1, commit `ada665189702d9f8cea080da2dfa28d037e7f08b` |
+| inclusionAI/Ming-flash-omni-2.0 | <a href="https://huggingface.co/inclusionAI/Ming-flash-omni-2.0" target="_blank" rel="noreferrer">https://huggingface.co/inclusionAI/Ming-flash-omni-2.0</a> | `c1ed5565e64e85a76826255c000b66a20d4634c3` |
+| zai-org/GLM-ASR-Nano-2512 | <a href="https://huggingface.co/zai-org/GLM-ASR-Nano-2512" target="_blank" rel="noreferrer">https://huggingface.co/zai-org/GLM-ASR-Nano-2512</a> | `61ba4e0b3309b6656edea3e93e419f7bd5c61957` |
 | Soul-AILab/SoulX-Transcriber (ModelScope) | <a href="https://modelscope.cn/models/Soul-AILab/SoulX-Transcriber" target="_blank" rel="noreferrer">https://modelscope.cn/models/Soul-AILab/SoulX-Transcriber</a> | tag master, commit `3770ecca33416e8d0088b493131742caaf0273f5` |
-
+| nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B | <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B" target="_blank" rel="noreferrer">https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B</a> | `c17667641642c4265ff2b7037dd101b7d4567634` |
 | Wespeaker/wespeaker-cnceleb-resnet34-LM | <a href="https://huggingface.co/Wespeaker/wespeaker-cnceleb-resnet34-LM" target="_blank" rel="noreferrer">https://huggingface.co/Wespeaker/wespeaker-cnceleb-resnet34-LM</a> | `ed25c1ecbd9e8d3c7944df95430da02bd3cdcf7a` |
 
-| Wespeaker/wespeaker-voxceleb-resnet221-LM | <a href="https://huggingface.co/Wespeaker/wespeaker-voxceleb-resnet221-LM" target="_blank" rel="noreferrer">https://huggingface.co/Wespeaker/wespeaker-voxceleb-resnet221-LM</a> | `26732f43821f238bfb258c5ef54924a798e62118` |
-
-| Wespeaker/wespeaker-voxceleb-resnet34-LM | <a href="https://huggingface.co/Wespeaker/wespeaker-voxceleb-resnet34-LM" target="_blank" rel="noreferrer">https://huggingface.co/Wespeaker/wespeaker-voxceleb-resnet34-LM</a> | `f0c48c298fd835726c27956a5d617bad7115627e` |
-
-**Datasets used in our current systems**
-
-| Dataset | Download | Declared version (files as downloaded) |
-
-|---|---|---|
-
-| 3D-Speaker | <a href="https://3dspeaker.github.io" target="_blank" rel="noreferrer">https://3dspeaker.github.io</a> | `train.tar.gz` (MD5 `c2cea55fd22a2b867d295fb35a2d3340`), `test.tar.gz` (MD5 `45972606dd10d3f7c1c31f27acdfbed7`), `trials/*`, `transcription.tar.gz`, `3dspeaker_files.tar.gz` |
-
-| AISHELL-4 | <a href="https://www.openslr.org/111" target="_blank" rel="noreferrer">https://www.openslr.org/111</a> | SLR111: `train_L.tar.gz`, `train_M.tar.gz`, `train_S.tar.gz`, `test.tar.gz` |
-
-| AliMeeting | <a href="https://www.openslr.org/119" target="_blank" rel="noreferrer">https://www.openslr.org/119</a> | SLR119: `Train_Ali_far.tar.gz`, `Train_Ali_near.tar.gz`, `Eval_Ali.tar.gz`, `Test_Ali.tar.gz` |
-
-**Other resources used**
+**Datasets and other resources**
 
 | Resource | Download | Declared version |
-
 |---|---|---|
-
+| AliMeeting | <a href="https://www.openslr.org/119/" target="_blank" rel="noreferrer">https://www.openslr.org/119/</a> | SLR119: `Train_Ali_far.tar.gz`, `Train_Ali_near.tar.gz`, `Eval_Ali.tar.gz`, `Test_Ali.tar.gz` |
+| CN-Celeb (CN-Celeb1 and CN-Celeb2) | <a href="https://www.openslr.org/82/" target="_blank" rel="noreferrer">https://www.openslr.org/82/</a> | SLR82: `cn-celeb_v2.tar.gz`, `cn-celeb2_v2.tar.gzaa`, `cn-celeb2_v2.tar.gzab`, `cn-celeb2_v2.tar.gzac` |
 | OpenCC conversion tables (data files only: `data/config/*.json`, `data/dictionary/*.txt`) | <a href="https://github.com/BYVoid/OpenCC" target="_blank" rel="noreferrer">https://github.com/BYVoid/OpenCC</a> | tag `ver.1.4.2`, commit `025f371dc76b598d77384fbdab90c937471844d8` |
-
-**Part 2. Additional candidate resources we may use**
-
-**Additional candidate models we may use**
-
-| Model | Download | Declared revision or version |
-
-|---|---|---|
-
-| AudenAI/TagSpeech-Alimeeting | <a href="https://huggingface.co/AudenAI/TagSpeech-Alimeeting" target="_blank" rel="noreferrer">https://huggingface.co/AudenAI/TagSpeech-Alimeeting</a> | `aec75b40a0d74a6258fc103524b28dc785bd096c` |
-
-| BUT-FIT/diarizen-meeting-base | <a href="https://huggingface.co/BUT-FIT/diarizen-meeting-base" target="_blank" rel="noreferrer">https://huggingface.co/BUT-FIT/diarizen-meeting-base</a> | `5703e6d927305c1d661d03d62cce32e7af777cb2` |
-
-| BUT-FIT/DiCoW_v3_3 | <a href="https://huggingface.co/BUT-FIT/DiCoW_v3_3" target="_blank" rel="noreferrer">https://huggingface.co/BUT-FIT/DiCoW_v3_3</a> | `c34b64d9a9c5148c65fd355bb188d60343a6b44f` |
-
-| chime-dasr/nemo_baseline_models — MSDD_v2_PALO_100ms_intrpl_3scales.nemo | <a href="https://huggingface.co/chime-dasr/nemo_baseline_models" target="_blank" rel="noreferrer">https://huggingface.co/chime-dasr/nemo_baseline_models</a> | `a6a73567c8994b6f849508ab4b67f9ed6db11da5` |
-
-| DataoceanAI/dolphin-small | <a href="https://huggingface.co/DataoceanAI/dolphin-small" target="_blank" rel="noreferrer">https://huggingface.co/DataoceanAI/dolphin-small</a> | `1df1f4f848fa1ad4bfe1fbdd1603ae45b5afb2ae` |
-
-| FireRedTeam/FireRedAudio | <a href="https://huggingface.co/FireRedTeam/FireRedAudio" target="_blank" rel="noreferrer">https://huggingface.co/FireRedTeam/FireRedAudio</a> | `3abf43d7539a2fc05991b9f89295c892f0a034f0` |
-
-| FireRedTeam/FireRedVAD | <a href="https://huggingface.co/FireRedTeam/FireRedVAD" target="_blank" rel="noreferrer">https://huggingface.co/FireRedTeam/FireRedVAD</a> | `7990aaccc6b7aec1e527743bd30201f2c4a03b8c` |
-
-| funasr/fsmn-vad | <a href="https://huggingface.co/funasr/fsmn-vad" target="_blank" rel="noreferrer">https://huggingface.co/funasr/fsmn-vad</a> | `df20e6b30c653645fa4ff125cacfcabd1020a669` |
-
-| funasr/paraformer-zh | <a href="https://huggingface.co/funasr/paraformer-zh" target="_blank" rel="noreferrer">https://huggingface.co/funasr/paraformer-zh</a> | `d7811ee3ac581fbcfdeb37c98c6ba674028433dc` |
-
-| FunAudioLLM/Fun-ASR-Nano-2512 | <a href="https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512" target="_blank" rel="noreferrer">https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512</a> | `272c57b82523ada6fd87095e955f8e29100979ab` |
-
-| FunAudioLLM/Fun-ASR-Nano-2512 (ModelScope) | <a href="https://modelscope.cn/models/FunAudioLLM/Fun-ASR-Nano-2512" target="_blank" rel="noreferrer">https://modelscope.cn/models/FunAudioLLM/Fun-ASR-Nano-2512</a> | tag master, commit `05201c46f1c38592b1567f857c0d56eab3d0d8ef` |
-
-| FunAudioLLM/SenseVoiceSmall | <a href="https://huggingface.co/FunAudioLLM/SenseVoiceSmall" target="_blank" rel="noreferrer">https://huggingface.co/FunAudioLLM/SenseVoiceSmall</a> | `3847d57b6bdf2dd8875cb1508d2af43d80a16bf7` |
-
-| iic/speech_campplus_sv_cn_cnceleb_16k | <a href="https://modelscope.cn/models/iic/speech_campplus_sv_cn_cnceleb_16k" target="_blank" rel="noreferrer">https://modelscope.cn/models/iic/speech_campplus_sv_cn_cnceleb_16k</a> | tag master, commit `9c497b43ed82e345deae3cc54ce6153a9e6e9f61` |
-
-| iic/speech_campplus_sv_zh-cn_3dspeaker_16k | <a href="https://modelscope.cn/models/iic/speech_campplus_sv_zh-cn_3dspeaker_16k" target="_blank" rel="noreferrer">https://modelscope.cn/models/iic/speech_campplus_sv_zh-cn_3dspeaker_16k</a> | tag v1.0.0, commit `575ea9302c1b0d1377e61accbbcb07a17d10d22a` |
-
-| iic/speech_eres2net_base_200k_sv_zh-cn_16k-common | <a href="https://modelscope.cn/models/iic/speech_eres2net_base_200k_sv_zh-cn_16k-common" target="_blank" rel="noreferrer">https://modelscope.cn/models/iic/speech_eres2net_base_200k_sv_zh-cn_16k-common</a> | tag v1.0.0, commit `002f3ac02e1664156c92330588900eb08e21370a` |
-
-| iic/speech_eres2net_base_sv_zh-cn_3dspeaker_16k | <a href="https://modelscope.cn/models/iic/speech_eres2net_base_sv_zh-cn_3dspeaker_16k" target="_blank" rel="noreferrer">https://modelscope.cn/models/iic/speech_eres2net_base_sv_zh-cn_3dspeaker_16k</a> | tag v1.0.1, commit `ee1963756e0b5332494aae640b11f20114e32954` |
-
-| iic/speech_eres2net_large_sv_zh-cn_3dspeaker_16k | <a href="https://modelscope.cn/models/iic/speech_eres2net_large_sv_zh-cn_3dspeaker_16k" target="_blank" rel="noreferrer">https://modelscope.cn/models/iic/speech_eres2net_large_sv_zh-cn_3dspeaker_16k</a> | tag v1.0.0, commit `7a2d9215f50685d3169bb3550b3e73758b73d519` |
-
-| iic/speech_eres2netv2w24s4ep4_sv_zh-cn_16k-common | <a href="https://modelscope.cn/models/iic/speech_eres2netv2w24s4ep4_sv_zh-cn_16k-common" target="_blank" rel="noreferrer">https://modelscope.cn/models/iic/speech_eres2netv2w24s4ep4_sv_zh-cn_16k-common</a> | tag v1.0.1, commit `ada665189702d9f8cea080da2dfa28d037e7f08b` |
-
-| inclusionAI/Ming-3.0-asr-tiny | <a href="https://huggingface.co/inclusionAI/Ming-3.0-asr-tiny" target="_blank" rel="noreferrer">https://huggingface.co/inclusionAI/Ming-3.0-asr-tiny</a> | `ac95e7b1678c08ea6f4a2581a051e432ed63e9b7` |
-
-| inclusionAI/Ming-3.0-audio-flash | <a href="https://huggingface.co/inclusionAI/Ming-3.0-audio-flash" target="_blank" rel="noreferrer">https://huggingface.co/inclusionAI/Ming-3.0-audio-flash</a> | `f32a52c70fa94767aec1892f6072326e42177315` |
-
-| inclusionAI/Ming-flash-omni-2.0 | <a href="https://huggingface.co/inclusionAI/Ming-flash-omni-2.0" target="_blank" rel="noreferrer">https://huggingface.co/inclusionAI/Ming-flash-omni-2.0</a> | `c1ed5565e64e85a76826255c000b66a20d4634c3` |
-
-| merlresearch/tf-locoformer (TF-Locoformer, WHAMR! and Libri2Mix weights) | <a href="https://github.com/merlresearch/tf-locoformer" target="_blank" rel="noreferrer">https://github.com/merlresearch/tf-locoformer</a> | commit `7a615460d347ff7334a13dbb831d16280da72cdc` |
-
-| microsoft/NOTSOFAR — css-models/notsofar/conformer1.0/sc (CSS model) | <a href="https://huggingface.co/datasets/microsoft/NOTSOFAR" target="_blank" rel="noreferrer">https://huggingface.co/datasets/microsoft/NOTSOFAR</a> | `ba8fd0f034ce185fe4d24f47e53b4b8194795f07` |
-
-| microsoft/VibeVoice-ASR | <a href="https://huggingface.co/microsoft/VibeVoice-ASR" target="_blank" rel="noreferrer">https://huggingface.co/microsoft/VibeVoice-ASR</a> | `d0c9efdb8d614685062c04425d91e01b6f37d944` |
-
-| mispeech/midashenglm-7b-1021-bf16 | <a href="https://huggingface.co/mispeech/midashenglm-7b-1021-bf16" target="_blank" rel="noreferrer">https://huggingface.co/mispeech/midashenglm-7b-1021-bf16</a> | `f7b0fdb745fc7997a62443007191b50f1c94702b` |
-
-| moonshotai/Kimi-Audio-7B-Instruct | <a href="https://huggingface.co/moonshotai/Kimi-Audio-7B-Instruct" target="_blank" rel="noreferrer">https://huggingface.co/moonshotai/Kimi-Audio-7B-Instruct</a> | `9a82a84c37ad9eb1307fb6ed8d7b397862ef9e6b` |
-
-| nvidia/diar_streaming_sortformer_4spk-v2.1 | <a href="https://huggingface.co/nvidia/diar_streaming_sortformer_4spk-v2.1" target="_blank" rel="noreferrer">https://huggingface.co/nvidia/diar_streaming_sortformer_4spk-v2.1</a> | `cd03eee90fbec18297ac31b8c21546e596b7f71c` |
-
-| nvidia/stt_zh_conformer_transducer_large | <a href="https://huggingface.co/nvidia/stt_zh_conformer_transducer_large" target="_blank" rel="noreferrer">https://huggingface.co/nvidia/stt_zh_conformer_transducer_large</a> | `8a923dba4d4cc33941d0bfa930e56bfa253d40ba` |
-
-| openai/whisper-large-v3 | <a href="https://huggingface.co/openai/whisper-large-v3" target="_blank" rel="noreferrer">https://huggingface.co/openai/whisper-large-v3</a> | `06f233fe06e710322aca913c1bc4249a0d71fce1` |
-
-| pyannote/brouhaha | <a href="https://huggingface.co/pyannote/brouhaha" target="_blank" rel="noreferrer">https://huggingface.co/pyannote/brouhaha</a> | `c93c9b537732dd50c28c0366c73f560c3a7aeb02` |
-
-| Qwen/Qwen2.5-7B (tokenizer and configuration files only) | <a href="https://huggingface.co/Qwen/Qwen2.5-7B" target="_blank" rel="noreferrer">https://huggingface.co/Qwen/Qwen2.5-7B</a> | `d149729398750b98c0af14eb82c78cfe92750796` |
-
-| Qwen/Qwen2.5-7B-Instruct | <a href="https://huggingface.co/Qwen/Qwen2.5-7B-Instruct" target="_blank" rel="noreferrer">https://huggingface.co/Qwen/Qwen2.5-7B-Instruct</a> | `a09a35458c702b33eeacc393d103063234e8bc28` |
-
-| Qwen/Qwen2.5-Omni-7B | <a href="https://huggingface.co/Qwen/Qwen2.5-Omni-7B" target="_blank" rel="noreferrer">https://huggingface.co/Qwen/Qwen2.5-Omni-7B</a> | `ae9e1690543ffd5c0221dc27f79834d0294cba00` |
-
-| Qwen/Qwen3-ASR-0.6B | <a href="https://huggingface.co/Qwen/Qwen3-ASR-0.6B" target="_blank" rel="noreferrer">https://huggingface.co/Qwen/Qwen3-ASR-0.6B</a> | `5eb144179a02acc5e5ba31e748d22b0cf3e303b0` |
-
-| Qwen/Qwen3-ForcedAligner-0.6B | <a href="https://huggingface.co/Qwen/Qwen3-ForcedAligner-0.6B" target="_blank" rel="noreferrer">https://huggingface.co/Qwen/Qwen3-ForcedAligner-0.6B</a> | `c7cbfc2048c462b0d63a45797104fc9db3ad62b7` |
-
-| Qwen/Qwen3-Omni-30B-A3B-Instruct | <a href="https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct" target="_blank" rel="noreferrer">https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct</a> | `26291f793822fb6be9555850f06dfe95f2d7e695` |
-
-| rewayai/suplime-large | <a href="https://huggingface.co/rewayai/suplime-large" target="_blank" rel="noreferrer">https://huggingface.co/rewayai/suplime-large</a> | `196763213776f1df8804e9d9652dc9f2d9b24540` |
-
-| snakers4/silero-vad (Silero VAD v6.3) | <a href="https://github.com/snakers4/silero-vad/releases/tag/v6.3" target="_blank" rel="noreferrer">https://github.com/snakers4/silero-vad/releases/tag/v6.3</a> | tag v6.3, commit `63d4a2a7bfce8cd9bb39ed8fa0afcb5236d73e01` |
-
-| stepfun-ai/Step-Audio-2-mini | <a href="https://huggingface.co/stepfun-ai/Step-Audio-2-mini" target="_blank" rel="noreferrer">https://huggingface.co/stepfun-ai/Step-Audio-2-mini</a> | `e36fdd5d71e0ea22f09dd94bbab9bfc544ca1e36` |
-
-| stepfun-ai/Step-Audio-R1.1 | <a href="https://huggingface.co/stepfun-ai/Step-Audio-R1.1" target="_blank" rel="noreferrer">https://huggingface.co/stepfun-ai/Step-Audio-R1.1</a> | `8abb296c09123345b09de57dbc2830b6a12134b1` |
-
-| TaurenMountain/PS4 | <a href="https://huggingface.co/TaurenMountain/PS4" target="_blank" rel="noreferrer">https://huggingface.co/TaurenMountain/PS4</a> | `8feb7a1b3da1264659f155c42bfb40a5be88d730` |
-
-| wenet/wespeaker_pretrained_models — voxblink2_samresnet100.zip | <a href="https://modelscope.cn/datasets/wenet/wespeaker_pretrained_models" target="_blank" rel="noreferrer">https://modelscope.cn/datasets/wenet/wespeaker_pretrained_models</a> | dataset commit `548e87a3fa9fb727a7d08d1387e1f710093c56dd`; archive sha256 `8acb906f51366e07d6fdba0498f7464b58d466ccf5ffc60aa272e38bb856462c`
- |
-
-| Wespeaker/wespeaker-voxceleb-redimnet2-B6-LM | <a href="https://huggingface.co/Wespeaker/wespeaker-voxceleb-redimnet2-B6-LM" target="_blank" rel="noreferrer">https://huggingface.co/Wespeaker/wespeaker-voxceleb-redimnet2-B6-LM</a> | `e34354de2429a45894905bd58c24c22250485b9a` |
-
-| zai-org/glm-4-voice-tokenizer | <a href="https://huggingface.co/zai-org/glm-4-voice-tokenizer" target="_blank" rel="noreferrer">https://huggingface.co/zai-org/glm-4-voice-tokenizer</a> | `a5f2404e63c84e92f5238908e1706316324ebafa` |
-
-| zai-org/GLM-ASR-Nano-2512 | <a href="https://huggingface.co/zai-org/GLM-ASR-Nano-2512" target="_blank" rel="noreferrer">https://huggingface.co/zai-org/GLM-ASR-Nano-2512</a> | `61ba4e0b3309b6656edea3e93e419f7bd5c61957` |
-
-| ZBang/USEF-TSE | <a href="https://huggingface.co/ZBang/USEF-TSE" target="_blank" rel="noreferrer">https://huggingface.co/ZBang/USEF-TSE</a> | `6e2bd14dd3a2d4fcb6abd246cce5f91538c08dbf` |
-
-| zhifeixie/Mega-ASR | <a href="https://huggingface.co/zhifeixie/Mega-ASR" target="_blank" rel="noreferrer">https://huggingface.co/zhifeixie/Mega-ASR</a> | `8a10bfd0cccb0c8b3be2852cae1e3ee73d6ffbf1` |
-
-**Additional candidate datasets we may use**
-
-| Dataset | Download | Declared version (files as downloaded) |
-
-|---|---|---|
-
-| AISHELL-5 | <a href="https://www.openslr.org/159" target="_blank" rel="noreferrer">https://www.openslr.org/159</a> | SLR159: `train.tar.gz`, `Dev.tar.gz`, `Eval1.tar.gz`, `Eval2.tar.gz`, `noise.tar.gz` |
-
-| CN-Celeb (CN-Celeb1 and CN-Celeb2) | <a href="https://www.openslr.org/82" target="_blank" rel="noreferrer">https://www.openslr.org/82</a> | SLR82: `cn-celeb_v2.tar.gz`, `cn-celeb2_v2.tar.gzaa`, `cn-celeb2_v2.tar.gzab`, `cn-celeb2_v2.tar.gzac` |</div>
+| 3D-Speaker | <a href="https://3dspeaker.github.io/" target="_blank" rel="noreferrer">https://3dspeaker.github.io/</a> | `train.tar.gz` (MD5 `c2cea55fd22a2b867d295fb35a2d3340`), `test.tar.gz` (MD5 `45972606dd10d3f7c1c31f27acdfbed7`), `trials/*`, `transcription.tar.gz`, `3dspeaker_files.tar.gz` |
+| AISHELL-5 | <a href="https://www.openslr.org/159/" target="_blank" rel="noreferrer">https://www.openslr.org/159/</a> | SLR159: `train.tar.gz`, `Dev.tar.gz`, `Eval1.tar.gz`, `Eval2.tar.gz`, `noise.tar.gz` |
+| AISHELL-4 | <a href="https://www.openslr.org/111/" target="_blank" rel="noreferrer">https://www.openslr.org/111/</a> | SLR111: `train_L.tar.gz`, `train_M.tar.gz`, `train_S.tar.gz`, `test.tar.gz` |</div>
 </details>
 <details class="faq-item"><summary>ASPK-EAR</summary>
 <div style="white-space:pre-wrap;overflow-wrap:anywhere;margin:1rem 0">1. Speech recognition models
